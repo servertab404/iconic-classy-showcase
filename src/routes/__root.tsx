@@ -78,9 +78,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Iconic Classy — BCA AI/ML Student" },
-      { name: "description", content: "Portfolio of Iconic Classy, aspiring ML engineer." },
-      { name: "author", content: "Iconic Classy" },
+      { title: "Aarav — BCA AI/ML Student" },
+      { name: "description", content: "Portfolio of Aarav, aspiring ML engineer." },
+      { name: "author", content: "Aarav" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

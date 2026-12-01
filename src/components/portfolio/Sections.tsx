@@ -320,7 +320,7 @@ function CertPreview({ cert }: { cert: Certification }) {
       <div className="pointer-events-none absolute -top-12 -right-8 size-40 rounded-full border border-violet/15" aria-hidden="true" />
       <div className="pointer-events-none absolute -bottom-10 -left-6 size-32 rounded-full border border-cyan/15" aria-hidden="true" />
       <div className="relative flex items-start justify-between gap-3">
-        <p className="font-mono text-[10px] tracking-[0.2em] text-cyan uppercase">Iconic Classy · Learning record</p>
+        <p className="font-mono text-[10px] tracking-[0.2em] text-cyan uppercase">Aarav · Learning record</p>
         <Award className="size-5 shrink-0 text-amber" strokeWidth={1.25} aria-hidden="true" />
       </div>
       <p className="relative mt-8 font-display text-xl font-semibold sm:text-2xl">{cert.title}</p>
@@ -345,7 +345,7 @@ export function Certifications() {
               <div className="pointer-events-none absolute -right-2 -bottom-8 size-40 rounded-full border border-cyan/15" aria-hidden="true" />
               <div className="relative flex items-start justify-between gap-4 border-b border-border pb-7">
                 <div>
-                  <p className="font-mono text-[10px] tracking-[0.2em] text-cyan uppercase">Iconic Classy / Learning record</p>
+                  <p className="font-mono text-[10px] tracking-[0.2em] text-cyan uppercase">Aarav / Learning record</p>
                   <p className="mt-2 font-mono text-[10px] tracking-[0.18em] text-muted-foreground uppercase">Certificate preview</p>
                 </div>
                 <Award className="size-8 shrink-0 text-amber" strokeWidth={1.25} aria-hidden="true" />

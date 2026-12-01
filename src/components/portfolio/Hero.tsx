@@ -46,7 +46,7 @@ export function Hero() {
           </motion.p>
 
           <h1 className="font-display text-5xl leading-[0.95] font-bold sm:text-7xl">
-            <ScrambleText text="Iconic Classy" className="shimmer-text block" />
+            <ScrambleText text="Aarav" className="shimmer-text block" />
           </h1>
 
           <motion.p
@@ -92,7 +92,7 @@ export function Hero() {
             <code>
               <span className="text-muted-foreground">class</span>{" "}
               <span className="text-cyan">Engineer</span>:{"\n"}
-              {"    "}name = <span className="text-amber">&quot;Iconic Classy&quot;</span>
+              {"    "}name = <span className="text-amber">&quot;Aarav&quot;</span>
               {"\n"}
               {"    "}role = <span className="text-amber">&quot;BCA AI/ML · Semester 1&quot;</span>
               {"\n"}

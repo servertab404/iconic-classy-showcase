@@ -24,9 +24,9 @@ import {
   getSiteContent,
 } from "@/lib/content.functions";
 
-const TITLE = "Iconic Classy — BCA AI/ML Student & Aspiring ML Engineer";
+const TITLE = "Aarav — BCA AI/ML Student & Aspiring ML Engineer";
 const DESCRIPTION =
-  "Portfolio of Iconic Classy, a first-semester BCA AI/ML student at Galgotia University building fundamentals in Python and web development toward machine learning engineering.";
+  "Portfolio of Aarav, a first-semester BCA AI/ML student at Galgotia University building fundamentals in Python and web development toward machine learning engineering.";
 
 export const Route = createFileRoute("/")({
   loader: async () => {

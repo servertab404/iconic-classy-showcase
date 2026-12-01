@@ -15,7 +15,7 @@ const TABS: Tab[] = [
     lang: "Python",
     lines: [
       { text: "class Engineer:", tone: "kw" },
-      { text: '    name = "Iconic Classy"', tone: "str" },
+      { text: '    name = "Aarav"', tone: "str" },
       { text: '    role = "BCA AI/ML · Semester 1"', tone: "str" },
       { text: '    stack = ["Python", "HTML", "CSS"]', tone: "str" },
       { text: "" },

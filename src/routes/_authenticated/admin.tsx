@@ -19,9 +19,9 @@ import { FALLBACK_CONTENT } from "@/lib/content";
 export const Route = createFileRoute("/_authenticated/admin")({
   head: () => ({
     meta: [
-      { title: "Admin — Iconic Classy" },
+      { title: "Admin — Aarav" },
       { name: "description", content: "Edit portfolio content." },
-      { property: "og:title", content: "Admin — Iconic Classy" },
+      { property: "og:title", content: "Admin — Aarav" },
       { property: "og:description", content: "Edit portfolio content." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -70,7 +70,7 @@ function AdminPage() {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
-            Iconic Classy
+            Aarav
           </p>
           <h1 className="font-display mt-1 text-3xl font-bold">Content admin</h1>
         </div>

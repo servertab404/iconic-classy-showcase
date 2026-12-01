@@ -5,10 +5,10 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign In — Iconic Classy" },
-      { name: "description", content: "Admin sign-in for the Iconic Classy portfolio." },
-      { property: "og:title", content: "Sign In — Iconic Classy" },
-      { property: "og:description", content: "Admin sign-in for the Iconic Classy portfolio." },
+      { title: "Sign In — Aarav" },
+      { name: "description", content: "Admin sign-in for Aarav's portfolio." },
+      { property: "og:title", content: "Sign In — Aarav" },
+      { property: "og:description", content: "Admin sign-in for Aarav's portfolio." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -55,7 +55,7 @@ function AuthPage() {
       >
         <div>
           <p className="font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
-            Iconic Classy
+            Aarav
           </p>
           <h1 className="font-display mt-2 text-2xl font-bold">
             {mode === "signin" ? "Admin sign in" : "Create admin account"}

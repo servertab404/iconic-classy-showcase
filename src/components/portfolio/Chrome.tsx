@@ -53,10 +53,10 @@ export function SiteNav() {
       >
         <a href="#hero" className="flex items-center gap-2.5">
           <span className="grid size-8 place-items-center rounded-lg border border-border font-display text-sm font-bold">
-            <span className="text-gradient">IC</span>
+            <span className="text-gradient">A</span>
           </span>
           <span className="hidden font-mono text-[11px] tracking-[0.18em] text-muted-foreground uppercase sm:inline">
-            iconic·classy
+            aarav
           </span>
         </a>
         <ul className="hidden items-center gap-7 md:flex">
@@ -96,7 +96,7 @@ export function SiteFooter() {
     <footer className="border-t border-border px-6 py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 sm:flex-row">
         <span className="font-display text-sm font-bold">
-          <span className="text-gradient">Iconic Classy</span>
+          <span className="text-gradient">Aarav</span>
         </span>
         <p className="font-mono text-xs text-muted-foreground">
           Designed &amp; built in 2026 · Galgotia University
